@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/img_rounded"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/rounder_bg_home"
+        android:elevation="2dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_back"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="15dp"
+        android:elevation="2dp"
+        android:padding="6dp"
+        android:src="@drawable/icon_back"
+        app:layout_constraintBottom_toBottomOf="@+id/img_rounded"
+        app:layout_constraintStart_toStartOf="@+id/img_rounded"
+        app:layout_constraintTop_toTopOf="@+id/img_rounded" />
+
+    <ImageView
+        android:id="@+id/img_avt"
+        android:layout_width="58dp"
+        android:layout_height="58dp"
+        android:layout_marginStart="5dp"
+        android:elevation="2dp"
+        android:src="@drawable/icon_avt"
+        app:layout_constraintBottom_toBottomOf="@+id/img_rounded"
+        app:layout_constraintStart_toEndOf="@+id/img_back"
+        app:layout_constraintTop_toTopOf="@+id/img_rounded" />
+
+    <TextView
+        android:id="@+id/tv_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="10dp"
+        android:elevation="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:scrollbars="horizontal"
+        android:text="@string/ho_ng_kh_c_ti_n"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/img_rounded"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toEndOf="@+id/img_avt"
+        app:layout_constraintTop_toTopOf="@+id/img_avt" />
+
+    <TextView
+        android:id="@+id/tv_state"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:elevation="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:scrollbars="horizontal"
+        android:text="@string/online"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@+id/tv_name"
+        app:layout_constraintTop_toBottomOf="@+id/tv_name" />
+
+    <ImageView
+        android:id="@+id/img_state"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/icon_state_on"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_state"
+        app:layout_constraintStart_toEndOf="@+id/tv_state"
+        app:layout_constraintTop_toTopOf="@+id/tv_state" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcv_chat"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="10dp"
+        app:layout_constraintBottom_toTopOf="@+id/bgr_bottom"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_rounded" />
+
+    <ImageView
+        android:id="@+id/bgr_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="#F4C3A4"
+        android:elevation="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/img_add_file"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginStart="10dp"
+        android:elevation="5dp"
+        android:padding="2dp"
+        android:src="@drawable/icon_add"
+        app:layout_constraintBottom_toBottomOf="@+id/bgr_bottom"
+        app:layout_constraintStart_toStartOf="@+id/bgr_bottom"
+        app:layout_constraintTop_toTopOf="@+id/bgr_bottom" />
+
+    <ImageView
+        android:id="@+id/img_camera"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/icon_camera"
+        android:elevation="5dp"
+        android:padding="4dp"
+        app:layout_constraintBottom_toBottomOf="@+id/img_add_file"
+        app:layout_constraintStart_toEndOf="@+id/img_add_file"
+        app:layout_constraintTop_toTopOf="@+id/img_add_file" />
+
+    <ImageView
+        android:id="@+id/img_image"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="2dp"
+        android:elevation="5dp"
+        android:src="@drawable/icon_image"
+        app:layout_constraintBottom_toBottomOf="@+id/img_camera"
+        app:layout_constraintStart_toEndOf="@+id/img_camera"
+        app:layout_constraintTop_toTopOf="@+id/img_camera" />
+
+    <EditText
+        android:id="@+id/edt_text"
+        android:layout_width="0dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="10dp"
+        android:layout_marginTop="-2dp"
+        android:background="@drawable/rounder_bg_home"
+        android:elevation="5dp"
+        android:ellipsize="end"
+        android:hint="@string/hello_my_friend"
+        android:maxLines="1"
+        android:paddingStart="8dp"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="@+id/img_image"
+        app:layout_constraintEnd_toStartOf="@+id/img_send"
+        app:layout_constraintStart_toEndOf="@+id/img_image"
+        app:layout_constraintTop_toTopOf="@+id/img_image"
+        tools:ignore="RtlSymmetry" />
+
+    <ImageView
+        android:id="@+id/img_send"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_marginEnd="10dp"
+        android:elevation="5dp"
+        android:src="@drawable/icon_send"
+        app:layout_constraintBottom_toBottomOf="@+id/bgr_bottom"
+        app:layout_constraintEnd_toEndOf="@+id/bgr_bottom"
+        app:layout_constraintTop_toTopOf="@+id/bgr_bottom" />
+</androidx.constraintlayout.widget.ConstraintLayout>

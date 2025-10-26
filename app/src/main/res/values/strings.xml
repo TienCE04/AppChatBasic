@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">AppChatTest</string>
+    <string name="message">Message</string>
+    <string name="b_n_b_c_a_b_n">Bạn bè của bạn</string>
+    <string name="ho_ng_kh_c_ti_n">Hoàng Khắc Tiến</string>
+    <string name="online">Online</string>
+    <string name="hello_my_friend">hello my friend</string>
+    <string name="list_users">List Users</string>
+    <string name="hoangkhactien204_gmail_com">hoangkhactien204@gmail.com</string>
+    <string name="hello">hello</string>
+    <string name="_11_11">11:11</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="update_one">Update</string>
+    <string name="startDate">Ngày học: </string>
+    <string name="so0">0</string>
+    <string name="gachCheo">/</string>
+    <string name="ghi_ch">Ghi chú</string>
+    <string name="ti_u">Tiêu đề</string>
+    <string name="h_y">Hủy</string>
+    <string name="th_i_gian">thời gian</string>
+    <string name="_10_45">[10:45]</string>
+    <string name="th_ng_b_o">Thông báo</string>
+    <string name="ch_n_th_ng_b_o_tr_c">Chọn thông báo trước</string>
+    <string name="todo">TODO</string>
+    <string name="hello_nwelcome_to_likeu">HELLO!\nWelcome to LikeU</string>
+    <string name="email">Email/Phone</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="password">Password</string>
+    <string name="or_login_with">────────────── Or login with ──────────────</string>
+    <string name="don_t_have_account">Don\'t have account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="login">Login</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="back_to_login">Back to login</string>
+    <string name="name">Name</string>
+</resources>
